@@ -1,7 +1,7 @@
 ## 👟 Issue Tracker
 - [[💡 Team 6 Home|Home]]
 
-### 구현 상세
+### 기능
 
 ### 주간 회의록
 
