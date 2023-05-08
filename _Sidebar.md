@@ -9,7 +9,7 @@
 - [[🧾 23.05.12 주간 리뷰 |🧾-23.05.12-팀-회의록]]
 
 </div>
-</details>
+<br>
 
 <details>
 <summary>📝 2주차 주간 회의록</summary>
@@ -20,6 +20,8 @@
 </div>
 </details>
 
+<br>
+
 <details>
 <summary>📝 3주차 주간 회의록</summary>
 <div markdown="1">
@@ -28,6 +30,8 @@
 
 </div>
 </details>
+
+<br>
 
 <details>
 <summary>📝 4주차 주간 회의록</summary>
