@@ -14,5 +14,3 @@
 | 이름 | 주소 | 라이선스 |
 |:---:|:----:|:-----:|
 | | | |
-
-- 본 문서는 [모아영 Wiki](https://github.com/daaaayeah/oss-moayoung/wiki)를 참조하여 작성되었습니다.
