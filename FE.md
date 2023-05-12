@@ -4,6 +4,7 @@
 - `eslint`, `prettier`: 협업을 위해 일관성 있는 코드 스타일을 유지하고 코드의 품질을 향상시키기 위해 사용
 - `react-app-rewired`: React.js의 webpack 설정을 변경해 절대경로를 지정해주기 위해서 사용
 - `css-module`: 클래스 이름의 충돌을 방지하고, 모듈로 css를 관리하여 중복 코드를 방지하기 위해 사용
+- `msw`: 백엔드 API 통신 전 Mock API를 제작해 사용하기 위해 사용
 
 # State 설계
 
