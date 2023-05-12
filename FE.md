@@ -1,5 +1,5 @@
 # 라이브러리
-- `jest`: 테스트 코드 작성을 위해 설치 
+- `jest`: 테스트 코드 작성을 위해 사용 
 - `react`: SPA 구현 및 효율적인 State 관리를 위해 사용
 - `eslint`, `prettier`: 협업을 위해 일관성 있는 코드 스타일을 유지하고 코드의 품질을 향상시키기 위해 사용
 - `react-app-rewired`: React.js의 webpack 설정을 변경해 절대경로를 지정해주기 위해서 사용
