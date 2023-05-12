@@ -33,7 +33,7 @@ name: string,
 }
 ```
 
-# Label
+### Label
 
 ```jsx
 {
@@ -112,7 +112,8 @@ frontend/
 # 코드 컨벤션
 
 1. 표현식 함수 및 람다 표기법을 사용합니다.
-```
+```jsx
 const handleClick = () => {
+...
 }
 ```
