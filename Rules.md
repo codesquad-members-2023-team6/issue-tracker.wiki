@@ -16,14 +16,16 @@
 
 ## 브랜치 전략
 ### 개요
-- `main`
-- `dev` 개발 브래치
+(표현 방식 수정 필요)
+- `main` 백업
+- `dev` 개발 작업
     - `fe` 프론트엔드 작업
         - `Task1` Linear와 이슈가 연동되는 브랜치
         - `Task2`
     - `be` 백엔드 작업
         - `Task1`
         - `Task2`
+- `release` 배포
 
 ### 규칙
 - Task단위로 PR (linear 에서 관리)
