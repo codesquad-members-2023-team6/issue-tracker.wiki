@@ -183,5 +183,4 @@ SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS;
 
 ---
 # Trouble shooting
-## 트러블 슈팅 notion
 - [링크](https://codesquad-team6.notion.site/4e7a4a7f8a3b4acb8af49ec0bdc0cf84?v=1731fbf6e38e46bd855a8d468849e0d0)
