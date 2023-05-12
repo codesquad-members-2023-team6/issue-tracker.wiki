@@ -10,7 +10,7 @@
 - 한 주동안 한 것, 신경썼던 것, 고마웠던 것 등
 
 # 이슈 관리
-- [링크](https://codesquad-team6.notion.site/1-acd5772da28343248abbb5d1a47240d3)
+- [링크](https://linear.app/codesquad-issue-tracker-2023/team/STO/active)
 
 # Github 규칙
 
