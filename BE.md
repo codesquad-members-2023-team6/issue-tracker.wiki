@@ -164,7 +164,8 @@ SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS;
 
 ### ERD
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/14e8cfda-eadf-4de3-9143-ea32b224ec12/Untitled.png)
+![image](https://github.com/codesquad-members-2023-team6/issue-tracker/assets/103120173/108f4e89-ba36-47d8-9e02-aa4ecf2f4615)
+
 
 ### API 명세서
 
@@ -172,15 +173,13 @@ SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS;
 
 ### 인프라 설계
 
-![image](https://github.com/codesquad-members-2023-team6/issue-tracker/assets/103120173/108f4e89-ba36-47d8-9e02-aa4ecf2f4615)
 
 
 - [[1차~2차 설계 참고 링크](https://www.notion.so/ad6fdf0fd1c841209dfc23c8aa85edfe)](https://www.notion.so/ad6fdf0fd1c841209dfc23c8aa85edfe)
 
 ### AWS ResourceMap
 
-![image](https://github.com/codesquad-members-2023-team6/issue-tracker/assets/103120173/777d9b74-e1e1-44ea-880a-86ccb9833389)
-
+![image](https://github.com/codesquad-members-2023-team6/issue-tracker/assets/103120173/37550b07-f28b-44ab-82cc-b05c64de75e2)
 
 ---
 # Trouble shooting
