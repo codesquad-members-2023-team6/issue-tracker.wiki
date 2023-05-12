@@ -111,9 +111,9 @@ frontend/
 
 # 코드 컨벤션
 
-1. 표현식 함수 및 람다 표기법을 사용합니다.
+1. 표현식 함수 및 람다 표기법을 사용합니다. 그리고 props는 구조 분해할당을 사용합니다.
 ```jsx
-const handleClick = () => {
+const Button = ({name, _onClick}) => {
 ...
 }
 ```
