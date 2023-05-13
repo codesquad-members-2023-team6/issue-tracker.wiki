@@ -120,7 +120,7 @@ const Button = ({name, _onClick}) => {
 ```
 
 
-2. 스타일 제어는 `css-modules`, `classnames` 라이브러리를 활용합니다. 클래스를 부여할 때는 다음과 같이 변수로 지정하여 넣도록 합니다.
+2. 스타일 제어는 `css-modules`, `classnames` 라이브러리를 활용합니다. 클래스를 부여할 때 클래스를 여러 개 적용해야 할 경우 다음과 같이 변수로 지정하여 넣도록 합니다.
 ```jsx
 ...
 import styles from './Button.module.css';
