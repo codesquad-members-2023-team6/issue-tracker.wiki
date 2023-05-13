@@ -128,7 +128,7 @@ import classNames from 'classnames/bind';
 
 export const Button = () => {
 const cx = classNames.bind(styles);
-const buttonClassNames = cx('color-primary');
+const buttonClassNames = `${cx('color-primary')} ${cx('color-primary')}`;
 return <button className={buttonClassNames}><button>
 }
 ...
